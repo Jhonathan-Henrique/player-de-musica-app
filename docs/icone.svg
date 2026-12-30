@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="160" height="160" role="img" aria-label="Ícone do JPlayer">
+  <defs>
+    <linearGradient id="f" gradientUnits="userSpaceOnUse" x1="18" y1="18" x2="90" y2="90"><stop stop-color="#34373b"/><stop offset="1" stop-color="#17181a"/></linearGradient>
+    <linearGradient id="v" gradientUnits="userSpaceOnUse" x1="40" y1="34" x2="62" y2="74"><stop stop-color="#ff3358"/><stop offset="1" stop-color="#d0002a"/></linearGradient>
+  </defs>
+  <rect x="18" y="18" width="72" height="72" rx="16" fill="url(#f)"/>
+  <path transform="translate(1.4 1.8)" fill="#000" fill-opacity=".69" fill-rule="evenodd" d="M43,36H51V60A12,12 0 0 1 27,60H35A4,4 0 0 0 43,60ZM55,36H68A12,12 0 0 1 68,60H63V72H55ZM64,42V54L74,48Z"/>
+  <path fill="url(#v)" fill-rule="evenodd" d="M43,36H51V60A12,12 0 0 1 27,60H35A4,4 0 0 0 43,60ZM55,36H68A12,12 0 0 1 68,60H63V72H55ZM64,42V54L74,48Z"/>
+</svg>

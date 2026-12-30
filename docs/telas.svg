@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 860" width="900" height="860" font-family="Roboto, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Telas Tocando agora e Playlists do JPlayer">
+  <defs>
+    <filter id="alto" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="5" dy="5" stdDeviation="5" flood-color="#131416"/><feDropShadow dx="-3" dy="-3" stdDeviation="4" flood-color="#383b40"/></filter>
+    <filter id="fone" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="12" dy="16" stdDeviation="16" flood-color="#0b0c0d"/></filter>
+    <linearGradient id="capa" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e4022f"/><stop offset="1" stop-color="#4a0f5c"/></linearGradient>
+    <linearGradient id="capa2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4022f"/><stop offset="1" stop-color="#1d3c78"/></linearGradient>
+    <symbol id="coracao" viewBox="0 0 24 24"><path d="M12,21C5,15.5 2,12.3 2,8.5C2,5.4 4.4,3 7.5,3C9.3,3 11,3.900 12,5.300C13,3.900 14.700,3 16.500,3C19.600,3 22,5.400 22,8.500C22,12.300 19,15.500 12,21Z"/></symbol>
+    <symbol id="busca" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10,3A7,7 0 1,0 14.300,15.500L19.400,20.600L20.800,19.200L15.700,14.100A7,7 0 0,0 10,3ZM10,5A5,5 0 1,1 10,15A5,5 0 0,1 10,5Z"/></symbol>
+    <symbol id="voltar" viewBox="0 0 24 24"><path d="M11,5L4,12L11,19L12.400,17.600L7.800,13H20V11H7.800L12.400,6.400Z"/></symbol>
+    <symbol id="pausa" viewBox="0 0 24 24"><path d="M6,4H10V20H6ZM14,4H18V20H14Z"/></symbol>
+    <symbol id="prox" viewBox="0 0 24 24"><path d="M3,5L12,12L3,19ZM12,5L21,12L12,19Z"/></symbol>
+    <symbol id="ant" viewBox="0 0 24 24"><path d="M21,5L12,12L21,19ZM12,5L3,12L12,19Z"/></symbol>
+    <symbol id="nota" viewBox="0 0 24 24"><path d="M9,4L20,2V15.500A3,3 0 1,1 18,12.700V6.400L11,7.700V18.500A3,3 0 1,1 9,15.700Z"/></symbol>
+    <symbol id="disco" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12,2A10,10 0 1,0 12,22A10,10 0 0,0 12,2ZM12,4A8,8 0 1,1 12,20A8,8 0 0,1 12,4ZM12,8A4,4 0 1,0 12,16A4,4 0 0,0 12,8Z"/></symbol>
+    <symbol id="relogio" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12,2A10,10 0 1,0 12,22A10,10 0 0,0 12,2ZM12,4A8,8 0 1,1 12,20A8,8 0 0,1 12,4ZM11,7V13L16,16L17,14.300L13,12V7Z"/></symbol>
+  </defs>
+  <rect width="900" height="860" rx="28" fill="#1b1e1f"/>
+
+  <g transform="translate(60 50)">
+    <rect width="360" height="760" rx="38" fill="#26282b" filter="url(#fone)"/>
+    <g fill="#26282b" filter="url(#alto)"><rect x="26" y="30" width="48" height="48" rx="13"/><rect x="286" y="30" width="48" height="48" rx="13"/><rect x="36" y="110" width="288" height="288" rx="24"/></g>
+    <use href="#voltar" x="39" y="43" width="22" height="22" fill="#a0a3a9"/><use href="#coracao" x="299" y="43" width="22" height="22" fill="#e4022f"/>
+    <text x="180" y="60" text-anchor="middle" font-size="16" fill="#f2f2f3">Tocando agora</text>
+    <rect x="45" y="119" width="270" height="270" rx="17" fill="url(#capa)"/>
+    <circle cx="180" cy="227" r="65" fill="#fff" opacity=".1"/>
+    <path fill="#1d0a2e" opacity=".62" d="M55,389V320h14V389ZM77,389V285h14V389ZM99,389V340h14V389ZM121,389V300h14V389ZM143,389V262h14V389ZM165,389V310h14V389ZM187,389V278h14V389ZM209,389V330h14V389ZM231,389V292h14V389ZM253,389V350h14V389ZM275,389V305h14V389Z"/>
+    <text x="180" y="236" text-anchor="middle" font-size="21" font-weight="600" letter-spacing="3" fill="#fff">NOITE CARMIM</text>
+    <g text-anchor="middle"><text x="180" y="446" font-size="21" fill="#f2f2f3">Noite carmim</text><text x="180" y="472" font-size="15" fill="#a0a3a9">Artista - Álbum</text></g>
+    <g font-size="13" fill="#a0a3a9"><text x="26" y="526">01:41</text><text x="334" y="526" text-anchor="end">03:51</text></g>
+    <rect x="26" y="544" width="308" height="7" rx="3.500" fill="#1a1b1e"/><rect x="26" y="544" width="135" height="7" rx="3.500" fill="#e4022f"/>
+    <circle cx="161" cy="547.500" r="9" fill="#e4022f"/><circle cx="161" cy="547.500" r="7" fill="#26282b"/><circle cx="161" cy="547.500" r="4" fill="#e4022f"/>
+    <g filter="url(#alto)"><circle cx="79" cy="650" r="31" fill="#26282b"/><circle cx="281" cy="650" r="31" fill="#26282b"/><circle cx="180" cy="650" r="40" fill="#e4022f"/></g>
+    <use href="#ant" x="67" y="638" width="24" height="24" fill="#f2f2f3"/><use href="#prox" x="269" y="638" width="24" height="24" fill="#f2f2f3"/><use href="#pausa" x="164" y="634" width="32" height="32" fill="#fff"/>
+  </g>
+
+  <g transform="translate(480 50)">
+    <rect width="360" height="760" rx="38" fill="#26282b" filter="url(#fone)"/>
+    <g fill="#26282b" filter="url(#alto)"><rect x="286" y="30" width="48" height="48" rx="13"/><rect x="22" y="146" width="316" height="136" rx="18"/><rect x="22" y="338" width="149" height="124" rx="18"/><rect x="189" y="338" width="149" height="124" rx="18"/><rect x="16" y="672" width="328" height="66" rx="16"/></g>
+    <use href="#busca" x="299" y="43" width="22" height="22" fill="#a0a3a9"/>
+    <text x="22" y="122" font-size="30" font-weight="300" fill="#f2f2f3">Playlists</text>
+    <use href="#nota" x="246" y="160" width="76" height="76" fill="#45484e"/>
+    <g fill="#26282b" filter="url(#alto)"><rect x="38" y="162" width="42" height="42" rx="12"/><rect x="38" y="352" width="42" height="42" rx="12"/><rect x="205" y="352" width="42" height="42" rx="12"/></g>
+    <g fill="#e4022f"><use href="#coracao" x="48" y="172" width="22" height="22"/><use href="#disco" x="48" y="362" width="22" height="22"/><use href="#relogio" x="215" y="362" width="22" height="22"/></g>
+    <g fill="#f2f2f3"><text x="38" y="248" font-size="17">Favoritas</text><text x="322" y="248" font-size="17" text-anchor="end">27</text><text x="22" y="320" font-size="19">Recomendadas</text><text x="38" y="426" font-size="15">Top 20</text><text x="205" y="426" font-size="15">De novo</text><text x="22" y="504" font-size="19">Suas músicas</text><text x="84" y="543" font-size="16">Maré baixa</text><text x="84" y="609" font-size="16" fill="#ff5a78">Noite carmim</text><text x="85" y="702" font-size="15">Noite carmim</text></g>
+    <g font-size="13" fill="#a0a3a9"><text x="38" y="267">As que você marcou</text><text x="322" y="267" text-anchor="end">músicas</text><text x="38" y="445">Mais tocadas</text><text x="205" y="445">Ouvidas há pouco</text><text x="84" y="562">Artista</text><text x="84" y="628">Artista</text><text x="338" y="552" text-anchor="end">04:12</text><text x="338" y="618" text-anchor="end">03:51</text><text x="85" y="721">Artista - Álbum</text></g>
+    <rect x="22" y="522" width="48" height="48" rx="10" fill="url(#capa2)"/><rect x="22" y="588" width="48" height="48" rx="10" fill="url(#capa)"/><rect x="25" y="681" width="48" height="48" rx="10" fill="url(#capa)"/>
+    <circle cx="311" cy="705" r="24" fill="#e4022f"/><use href="#pausa" x="302" y="696" width="18" height="18" fill="#fff"/>
+  </g>
+</svg>

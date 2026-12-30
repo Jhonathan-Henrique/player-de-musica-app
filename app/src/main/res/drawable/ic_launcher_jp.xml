@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- JP com um play recortado dentro do P. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="1.4"
+        android:translateY="1.8">
+        <path
+            android:fillColor="#B0000000"
+            android:fillType="evenOdd"
+            android:pathData="M43,36H51V60A12,12 0 0 1 27,60H35A4,4 0 0 0 43,60ZM55,36H68A12,12 0 0 1 68,60H63V72H55ZM64,42V54L74,48Z" />
+    </group>
+    <path
+        android:fillType="evenOdd"
+        android:pathData="M43,36H51V60A12,12 0 0 1 27,60H35A4,4 0 0 0 43,60ZM55,36H68A12,12 0 0 1 68,60H63V72H55ZM64,42V54L74,48Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="40"
+                android:startY="34"
+                android:endX="62"
+                android:endY="74"
+                android:startColor="#FFFF3358"
+                android:endColor="#FFD0002A" />
+        </aapt:attr>
+    </path>
+</vector>

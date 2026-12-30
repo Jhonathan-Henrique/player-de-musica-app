@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JPlayer</string>
+    <color name="base">#26282B</color>
+    <style name="Theme.JPlayer" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/base</item>
+    </style>
+</resources>
